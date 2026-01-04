@@ -1,0 +1,9 @@
+
+
+.card{
+    object-fit: cover;
+    object-position: top;
+    border-radius: 20px;
+    filter:grayscale(100) brightness(1.1);
+    
+}
